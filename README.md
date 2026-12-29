@@ -25,11 +25,8 @@ Machine Learning model for predicting customer retention.
 ### Network Intrusion Detection System
 Security-focused ML project for intrusion detection.
 
-## 🎯 2026 Goals
-- Build Student Performance Analyzer
-- Build Patient Readmission Prediction System
-- Contribute to Open Source
-- Secure Software Engineering Internship
+### House Price Prediction System
+ML- model for predicting house prices
 
 ## 📫 Connect With Me
 - LinkedIn:https://www.linkedin.com/in/devansh-parmar1/
